@@ -1,0 +1,6 @@
+{
+  "name": "VS Code Clone",
+  "description": "An interactive VS Code IDE with modular file explorers, live preview browsers, integrated AI Copilot assistant, interactive Git control, multiple extension themes, and terminal code executions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
